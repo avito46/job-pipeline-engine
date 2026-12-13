@@ -1,0 +1,129 @@
+{
+  "execution": {
+    "enable_browser_apply": false,
+    "dry_run": false,
+    "max_applications_per_run": 10,
+    "max_applications_per_day": 12,
+    "min_action_delay_sec": 3.5,
+    "max_action_delay_sec": 8.5,
+    "between_apps_delay_sec": [45, 110]
+  },
+  "target_roles": {
+    "include_keywords": [
+      "Backend Developer Intern",
+      "Backend Intern",
+      "Backend Engineer Intern",
+      "Python Developer Intern",
+      "Python Intern",
+      "Software Engineer Intern",
+      "SDE Intern",
+      "DevOps Intern",
+      "Cloud Intern",
+      "Cloud Engineering Intern",
+      "Platform Engineering Intern",
+      "Infrastructure Intern",
+      "Site Reliability Intern",
+      "SRE Intern",
+      "Full Stack Intern",
+      "QA Automation Intern"
+    ],
+    "exclude_keywords": [
+      "Senior",
+      "Staff",
+      "Lead",
+      "Principal",
+      "Manager",
+      "Director",
+      "Architect",
+      "2+ years",
+      "3+ years",
+      "4+ years",
+      "5+ years",
+      "Unpaid",
+      "Sales",
+      "Marketing",
+      "HR",
+      "Business Development",
+      "PHP",
+      "WordPress",
+      "Android",
+      "iOS",
+      "Flutter"
+    ]
+  },
+  "locations": {
+    "preferred": [
+      "Remote",
+      "Work from Home",
+      "India",
+      "Ghaziabad",
+      "Noida",
+      "Greater Noida",
+      "Delhi",
+      "New Delhi",
+      "Delhi NCR",
+      "Gurugram",
+      "Gurgaon",
+      "Bengaluru",
+      "Bangalore",
+      "Hyderabad",
+      "Pune"
+    ],
+    "strict_match": true
+  },
+  "compensation": {
+    "min_monthly_stipend_inr": 10000,
+    "allow_unlisted": true
+  },
+  "companies": {
+    "blacklist": [],
+    "priority": [
+      "Postman",
+      "Razorpay",
+      "BrowserStack",
+      "Zerodha",
+      "Groww",
+      "CRED",
+      "Atlassian",
+      "Adobe",
+      "Amazon",
+      "Microsoft"
+    ],
+    "greenhouse_boards": [
+      "postman",
+      "razorpay",
+      "browserstack",
+      "groww",
+      "phonepe"
+    ],
+    "lever_boards": [
+      "cred",
+      "meesho"
+    ],
+    "ashby_boards": [
+      "linear",
+      "replit"
+    ]
+  },
+  "scoring": {
+    "min_deterministic_score": 55,
+    "min_llm_score": 72,
+    "high_priority_skills": [
+      "Python",
+      "Flask",
+      "REST API",
+      "Docker",
+      "AWS",
+      "boto3",
+      "Lambda",
+      "Linux",
+      "MySQL",
+      "SQLite",
+      "PostgreSQL",
+      "pytest",
+      "Kubernetes",
+      "CI/CD",
+      "React"
+    ]
+  }
+}

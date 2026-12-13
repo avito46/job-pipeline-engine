@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local state
+.env
+storage_state.json
+LINKEDIN_SESSION_JSON
+*.log
+dry_run_screenshots/
+
+# SQLite transient WAL/SHM files (keep data/jobs.db tracked!)
+data/*.db-wal
+data/*.db-shm
+docs/index.html
+data/jobs.db
+.github
+config/profile.json
+assets/resume.pdf
